@@ -1,0 +1,64 @@
+# ================================
+#   .NET Worker Service .gitignore
+# ================================
+
+# Build outputs
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# JetBrains Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# NuGet packages (older .NET Framework)
+packages/
+
+# Logs
+*.log
+
+# Resharper / Rider
+_ReSharper.Caches/
+
+# Temp files
+*.tmp
+*.temp
+
+# DotNet local tools
+.dotnet/
+
+# Environment configs - local only
+appsettings.Development.json
+appsettings.json
+
+# Prevent committing sensitive configs
+secrets.json
+
+# User Secrets folder (global - not in project, but just in case)
+**/UserSecrets/*
+
+# SQLite / LiteDB / local DB
+*.db
+*.db-shm
+*.db-wal
+
+# Cache
+*.cache
+*.pid
+*.lock.json
+
+# Docker
+**/docker-compose.override.yml
+**/*.env
+
+# OS specifics
+# macOS
+.DS_Store
+# Windows
+Thumbs.db
