@@ -1,7 +1,7 @@
 using Microsoft.EntityFrameworkCore;
 using MoneyManagementBotApp.Entities;
 
-namespace MoneyManagementBotApp; // <--- QUAN TRỌNG: Phải có namespace này
+namespace MoneyManagementBotApp;
 
 public class AppDbContext : DbContext
 {
@@ -9,4 +9,5 @@ public class AppDbContext : DbContext
 
     public DbSet<Transaction> Transactions { get; set; }
     public DbSet<Category> Categories { get; set; }
+    public DbSet<AllowedUser> AllowedUsers { get; set; }
 }

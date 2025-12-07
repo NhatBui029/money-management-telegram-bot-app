@@ -4,9 +4,11 @@ using MoneyManagementBotApp.Entities;
 
 var builder = Host.CreateApplicationBuilder(args);
 
-// Đăng ký Database (Bỏ dòng UseSnakeCaseNamingConvention đi vì bạn chưa cài)
+// Đăng ký Database (Chuyển từ PostgreSQL sang MySQL)
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
+    options.UseMySql(
+        builder.Configuration.GetConnectionString("DefaultConnection"),
+        ServerVersion.AutoDetect(builder.Configuration.GetConnectionString("DefaultConnection"))));
 
 // Đăng ký Worker
 builder.Services.AddHostedService<Worker>();
