@@ -1,10 +1,9 @@
-using MoneyManagementBotApp; // Import namespace chính
+using MoneyManagementBotApp; 
 using Microsoft.EntityFrameworkCore;
 using MoneyManagementBotApp.Entities;
 
 var builder = Host.CreateApplicationBuilder(args);
 
-// Đăng ký Database (Chuyển từ PostgreSQL sang MySQL)
 builder.Services.AddDbContext<AppDbContext>(options =>
     options.UseMySql(
         builder.Configuration.GetConnectionString("DefaultConnection"),

@@ -36,6 +36,7 @@ _ReSharper.Caches/
 # Environment configs - local only
 appsettings.Development.json
 appsettings.json
+appsettings.Production.json
 
 # Prevent committing sensitive configs
 secrets.json
